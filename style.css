@@ -1,0 +1,169 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+body {
+    background-color: #0B0F19;
+    color: #F8FAFC;
+    line-height: 1.6;
+}
+
+p {
+    color: #94A3B8;
+    margin: 15px 0;
+}
+
+h2 {
+    padding-bottom: 12px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(197, 180, 250, 0.281);
+}
+
+.container {
+    background-color: #151C2C;
+    border-radius: 20px;
+    max-width: 80%;
+    margin: 30px auto;
+    padding: 20px;
+    box-shadow: 0 0 20px rgba(138, 92, 246, 0.2),
+        0 0 30px rgba(109, 40, 217, 0.25);
+    transition: all 0.3s ease;
+}
+
+.txt-center {
+    text-align: center;
+}
+
+
+.g-text {
+    color: #9A9AA5;
+}
+
+.bg-secondary {
+    background-color: #5B21B6;
+    box-shadow: 0 0 25px rgba(139, 92, 246, 0.45),
+        0 0 60px rgba(109, 40, 217, 0.25);
+}
+
+.bg-footer {
+    background-color: #070A12;
+}
+
+
+
+nav {
+    MAX-WIDTH: 80%;
+    margin: 2px auto;
+
+}
+
+.nav-links {
+    margin: 0px;
+
+}
+
+a {
+    color: #ffffff;
+    text-decoration: none;
+    background-color: #ffffff13;
+    color: #ffffff;
+    border: 2px solid #ffffff3f;
+    padding: 10px 20px;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+
+a:hover {
+    background-color: #8B5CF6;
+    box-shadow: 0 0 18px rgba(139, 92, 246, 0.7);
+}
+
+.float {
+    float: left;
+}
+
+.clear {
+    clear: both;
+}
+
+.aboutimg {
+    width: 25%;
+    padding: 10px;
+    padding-right: 30px;
+}
+
+.aboutimg img {
+    height: 135px;
+    border-radius: 50%;
+
+}
+
+.abouttxt {
+    width: 75%;
+}
+
+span {
+    color: rgb(194, 88, 88);
+}
+
+.abouttxt a{
+      display: inline-block;
+
+    margin-top: 10px;
+}
+
+.CARD {
+    width: 25%;
+    padding: 20px;
+
+}
+
+.card-inner {
+    background-color: #ffffff13;
+    border: 2px solid #ffffff3f;
+    padding: 15px;
+    border-radius: 20px;
+}
+
+.card-inner h3,
+p {
+    font-size: 12px;
+}
+
+.SLIDE {
+    background-color: #ffffff13;
+    border: 2px solid #ffffff3f;
+    border-left: 5px solid rgb(194, 88, 88);
+    border-radius: 12px;
+    padding: 24px 30px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.02);
+    margin-bottom: 15px;
+}
+
+.SLIDEIMG {
+    width: 80px;
+    height: 80px;
+    background-color: #ffffff13;
+    border: 2px solid #ffffff3f;
+    border-radius: 20px;
+    margin-right: 15px;
+    text-align: center;
+
+}
+
+.SLIDE img {
+    width: 50px;
+    margin: 15px 0;
+    border-radius: 10%;
+
+}
+
+.SLIDE h4 {
+    margin-top: 10px;
+    color: rgb(194, 88, 88);
+}
